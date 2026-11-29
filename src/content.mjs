@@ -91,26 +91,25 @@ export const content = {
         {
           question: 'Can my computer run it?',
           answer: 'The Mac app requires Apple Silicon and macOS 14 or later. It has been verified on an M4 Pro with 24GB of unified memory; that is a tested configuration, not a universal minimum. The Windows app targets Windows 11 x64, with support for AMD ROCm and NVIDIA CUDA. Memory and storage requirements depend on the selected model.',
-          linkLabel: 'Windows tested hardware',
-          link: 'https://github.com/ModelTC/LightX2V-Windows-App/blob/main/docs/testing.md',
+          links: [{ label: 'Windows tested hardware', href: 'https://github.com/ModelTC/LightX2V-Windows-App/blob/main/docs/testing.md' }],
         },
         {
           question: 'macOS cannot verify the developer. What should I do?',
           answer: 'After attempting to open an app downloaded from the official repository’s Releases, go to System Settings → Privacy & Security. Find LightX2V, choose Open Anyway, and follow the system prompts.',
-          linkLabel: 'Mac installation guide',
-          link: 'https://github.com/ModelTC/LightX2V-Mac-App#download',
+          links: [{ label: 'Mac installation guide', href: 'https://github.com/ModelTC/LightX2V-Mac-App#download' }],
         },
         {
           question: 'How do I install the Windows app?',
           answer: 'Run LightX2V-Setup.exe to install the app. If you downloaded the portable ZIP, extract it completely before opening LightX2V.Windows.exe. Open the app and follow its setup wizard.',
-          linkLabel: 'Windows installation guide',
-          link: 'https://github.com/ModelTC/LightX2V-Windows-App/blob/main/docs/getting-started.md',
+          links: [{ label: 'Windows installation guide', href: 'https://github.com/ModelTC/LightX2V-Windows-App/blob/main/docs/getting-started.md' }],
         },
         {
-          question: 'Which release channel does each app use?',
-          answer: 'The Mac and Windows download buttons both install the current Stable release. To try new Windows changes ahead of the next Stable release, use the Latest build.',
-          linkLabel: 'Windows Latest release',
-          link: 'https://github.com/ModelTC/LightX2V-Windows-App/releases/tag/latest',
+          question: 'Which release channels are available for Mac and Windows?',
+          answer: 'Both apps offer Stable and Latest. The main download buttons provide Stable. Choose Latest for your platform to try changes before the next stable release.',
+          links: [
+            { label: 'Mac Latest release', href: 'https://github.com/ModelTC/LightX2V-Mac-App/releases/tag/latest' },
+            { label: 'Windows Latest release', href: 'https://github.com/ModelTC/LightX2V-Windows-App/releases/tag/latest' },
+          ],
         },
         {
           question: 'Do I need an internet connection?',
@@ -220,26 +219,25 @@ export const content = {
         {
           question: '我的电脑可以运行吗？',
           answer: 'Mac 版需要 Apple Silicon 和 macOS 14 或更新系统，已在 24GB 统一内存的 M4 Pro 上验证；这是已验证配置，不是所有模型通用的最低要求。Windows 版面向 Windows 11 x64，支持 AMD ROCm 与 NVIDIA CUDA。内存和存储需求取决于所选模型。',
-          linkLabel: 'Windows 已验证硬件',
-          link: 'https://github.com/ModelTC/LightX2V-Windows-App/blob/main/docs/testing.md',
+          links: [{ label: 'Windows 已验证硬件', href: 'https://github.com/ModelTC/LightX2V-Windows-App/blob/main/docs/testing.md' }],
         },
         {
           question: 'Mac 提示无法验证开发者，怎么办？',
           answer: '确认 App 来自官方仓库的 Releases 后，先尝试打开一次，再到「系统设置 → 隐私与安全性」中找到 LightX2V，点击「仍要打开」，并按系统提示确认。',
-          linkLabel: 'Mac 安装指南',
-          link: 'https://github.com/ModelTC/LightX2V-Mac-App#download',
+          links: [{ label: 'Mac 安装指南', href: 'https://github.com/ModelTC/LightX2V-Mac-App#download' }],
         },
         {
           question: 'Windows 下载后如何安装？',
           answer: '运行 LightX2V-Setup.exe 完成安装。如果下载的是便携 ZIP，请先完整解压，再运行 LightX2V.Windows.exe。打开应用后，按向导完成首次设置。',
-          linkLabel: 'Windows 安装指南',
-          link: 'https://github.com/ModelTC/LightX2V-Windows-App/blob/main/docs/getting-started.md',
+          links: [{ label: 'Windows 安装指南', href: 'https://github.com/ModelTC/LightX2V-Windows-App/blob/main/docs/getting-started.md' }],
         },
         {
-          question: 'Mac 和 Windows 分别使用什么发布渠道？',
-          answer: 'Mac 和 Windows 的下载按钮均提供当前 Stable 稳定版。如需提前试用下个稳定版的 Windows 改动，可选择 Latest 最新构建。',
-          linkLabel: 'Windows Latest 最新构建',
-          link: 'https://github.com/ModelTC/LightX2V-Windows-App/releases/tag/latest',
+          question: 'Mac 和 Windows 有哪些发布渠道？',
+          answer: 'Mac 和 Windows 都提供 Stable（稳定版）和 Latest（最新构建）。官网下载按钮默认提供 Stable。想提前试用新改动，可以选择对应平台的 Latest。',
+          links: [
+            { label: 'Mac Latest 最新构建', href: 'https://github.com/ModelTC/LightX2V-Mac-App/releases/tag/latest' },
+            { label: 'Windows Latest 最新构建', href: 'https://github.com/ModelTC/LightX2V-Windows-App/releases/tag/latest' },
+          ],
         },
         {
           question: '需要一直联网吗？',

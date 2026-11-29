@@ -139,3 +139,5 @@ html[data-theme=dark] {
   .brand-mark { width: 31px; }
   .hero::after { inset: 23% -30% auto; }
 }
+
+.faq-answer a + a { margin-inline-start: 1em; }
