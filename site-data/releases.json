@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-11-29T07:09:15.699Z",
+  "syncedAt": "2026-11-29T07:18:32.700Z",
   "mac": {
     "platform": "mac",
     "repository": "ModelTC/LightX2V-Mac-App",
@@ -9,13 +9,13 @@
     "releaseId": 411009856,
     "releaseUrl": "https://github.com/ModelTC/LightX2V-Mac-App/releases/tag/stable",
     "publishedAt": "2026-10-12T21:28:35Z",
-    "url": "https://github.com/ModelTC/LightX2V-Mac-App/releases/download/stable/LightX2V-APP-macOS-arm64.zip",
-    "fileName": "LightX2V-APP-macOS-arm64.zip",
-    "size": 18541504,
+    "url": "https://github.com/ModelTC/LightX2V-Mac-App/releases/download/stable/LightX2V-APP-macOS-arm64.dmg",
+    "fileName": "LightX2V-APP-macOS-arm64.dmg",
+    "size": 19984931,
     "asset": {
-      "id": 778031697,
-      "updatedAt": "2026-11-22T05:48:12Z",
-      "digest": "sha256:04799e29452ec7ad1ac5b4b7697ee1643cfff0db035f9eca079a92153f69549f"
+      "id": 807469335,
+      "updatedAt": "2026-11-29T07:15:25Z",
+      "digest": "sha256:6bc04a815cfe4bb53abc9bf709df1b6925e6fe6a079448bc0a6ae2062ebb2569"
     }
   },
   "windows": {
@@ -38,6 +38,6 @@
   "stars": {
     "repository": "ModelTC/LightX2V",
     "count": 3037,
-    "updatedAt": "2026-11-29T07:09:15.699Z"
+    "updatedAt": "2026-11-29T07:18:32.700Z"
   }
 }
