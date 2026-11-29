@@ -90,7 +90,7 @@ export const content = {
         },
         {
           question: 'Can my computer run it?',
-          answer: 'The Mac app requires Apple Silicon and macOS 14 or later. It has been verified on an M4 Pro with 24GB of unified memory; that is a tested configuration, not a universal minimum. The Windows app targets Windows 11 x64, with AMD ROCm and NVIDIA CUDA support in preview. Memory and storage requirements depend on the selected model.',
+          answer: 'The Mac app requires Apple Silicon and macOS 14 or later. It has been verified on an M4 Pro with 24GB of unified memory; that is a tested configuration, not a universal minimum. The Windows app targets Windows 11 x64, with support for AMD ROCm and NVIDIA CUDA. Memory and storage requirements depend on the selected model.',
           linkLabel: 'Windows tested hardware',
           link: 'https://github.com/ModelTC/LightX2V-Windows-App/blob/main/docs/testing.md',
         },
@@ -108,7 +108,9 @@ export const content = {
         },
         {
           question: 'Which release channel does each app use?',
-          answer: 'Mac uses Stable. Windows uses Latest until a downloadable Stable release is available. GitHub serves the current package for each channel.',
+          answer: 'The Mac and Windows download buttons both install the current Stable release. To try new Windows changes ahead of the next Stable release, use the Latest build.',
+          linkLabel: 'Windows Latest release',
+          link: 'https://github.com/ModelTC/LightX2V-Windows-App/releases/tag/latest',
         },
         {
           question: 'Do I need an internet connection?',
@@ -217,7 +219,7 @@ export const content = {
         },
         {
           question: '我的电脑可以运行吗？',
-          answer: 'Mac 版需要 Apple Silicon 和 macOS 14 或更新系统，已在 24GB 统一内存的 M4 Pro 上验证；这是已验证配置，不是所有模型通用的最低要求。Windows 版面向 Windows 11 x64，AMD ROCm 与 NVIDIA CUDA 支持处于预览阶段。内存和存储需求取决于所选模型。',
+          answer: 'Mac 版需要 Apple Silicon 和 macOS 14 或更新系统，已在 24GB 统一内存的 M4 Pro 上验证；这是已验证配置，不是所有模型通用的最低要求。Windows 版面向 Windows 11 x64，支持 AMD ROCm 与 NVIDIA CUDA。内存和存储需求取决于所选模型。',
           linkLabel: 'Windows 已验证硬件',
           link: 'https://github.com/ModelTC/LightX2V-Windows-App/blob/main/docs/testing.md',
         },
@@ -235,7 +237,9 @@ export const content = {
         },
         {
           question: 'Mac 和 Windows 分别使用什么发布渠道？',
-          answer: 'Mac 使用 Stable 稳定版。Windows 优先提供可下载的 Stable，发布前使用滚动更新的 Latest。下载按钮指向 GitHub 对应渠道的当前安装包。',
+          answer: 'Mac 和 Windows 的下载按钮均提供当前 Stable 稳定版。如需提前试用下个稳定版的 Windows 改动，可选择 Latest 最新构建。',
+          linkLabel: 'Windows Latest 最新构建',
+          link: 'https://github.com/ModelTC/LightX2V-Windows-App/releases/tag/latest',
         },
         {
           question: '需要一直联网吗？',
