@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "syncedAt": "2026-11-29T07:18:32.700Z",
+  "syncedAt": "2026-11-29T08:01:39.567Z",
   "mac": {
     "platform": "mac",
     "repository": "ModelTC/LightX2V-Mac-App",
@@ -21,23 +21,23 @@
   "windows": {
     "platform": "windows",
     "repository": "ModelTC/LightX2V-Windows-App",
-    "channel": "latest",
-    "version": "latest",
-    "releaseId": 442475821,
-    "releaseUrl": "https://github.com/ModelTC/LightX2V-Windows-App/releases/tag/latest",
-    "publishedAt": "2026-11-12T03:52:24Z",
-    "url": "https://github.com/ModelTC/LightX2V-Windows-App/releases/download/latest/LightX2V-Setup.exe",
+    "channel": "stable",
+    "version": "stable",
+    "releaseId": 462169262,
+    "releaseUrl": "https://github.com/ModelTC/LightX2V-Windows-App/releases/tag/stable",
+    "publishedAt": "2026-11-29T07:58:12Z",
+    "url": "https://github.com/ModelTC/LightX2V-Windows-App/releases/download/stable/LightX2V-Setup.exe",
     "fileName": "LightX2V-Setup.exe",
     "size": 92935168,
     "asset": {
-      "id": 807443230,
-      "updatedAt": "2026-11-29T07:03:16Z",
+      "id": 807583691,
+      "updatedAt": "2026-11-29T07:58:11Z",
       "digest": "sha256:4900625d07f7bc9a162d0ed32a6433b27e89a40afdd9557c8b0bace563b83ab7"
     }
   },
   "stars": {
     "repository": "ModelTC/LightX2V",
     "count": 3037,
-    "updatedAt": "2026-11-29T07:18:32.700Z"
+    "updatedAt": "2026-11-29T08:01:39.567Z"
   }
 }
