@@ -4,7 +4,7 @@ export const repositories = Object.freeze({
   stars: 'ModelTC/LightX2V',
 });
 
-const macAssetName = 'LightX2V-APP-macOS-arm64.zip';
+const macAssetNames = ['LightX2V-APP-macOS-arm64.dmg', 'LightX2V-APP-macOS-arm64.zip'];
 const windowsInstallerName = 'LightX2V-Setup.exe';
 const windowsZipName = /^(?:LightX2V-APP-Windows-x64|LightX2V-Windows-.+-win-x64)\.zip$/;
 
@@ -55,8 +55,8 @@ export function resolveMacRelease(release) {
   if (!release || release.draft || release.prerelease || release.tag_name !== 'stable') {
     throw new Error('Mac Stable must be a published, non-preview stable tag.');
   }
-  const asset = downloadableAsset(release, repositories.mac, name => name === macAssetName);
-  if (!asset) throw new Error('Mac Stable has no uploaded Apple Silicon app ZIP.');
+  const asset = macAssetNames.map(name => downloadableAsset(release, repositories.mac, candidate => candidate === name)).find(Boolean);
+  if (!asset) throw new Error('Mac Stable has no uploaded Apple Silicon app package.');
   return releaseRecord(release, asset, 'mac');
 }
 
@@ -99,7 +99,7 @@ export function validateSnapshot(snapshot) {
     }
     officialURL(record.url, repositories[platform], 'releases/download/');
     officialURL(record.releaseUrl, repositories[platform], 'releases/');
-    if (platform === 'mac' && (record.channel !== 'stable' || record.version !== 'stable' || record.fileName !== macAssetName)) {
+    if (platform === 'mac' && (record.channel !== 'stable' || record.version !== 'stable' || !macAssetNames.includes(record.fileName))) {
       throw new Error('Cached Mac app must use the Stable channel.');
     }
     if (platform === 'windows' && record.fileName !== windowsInstallerName && !windowsZipName.test(record.fileName)) {

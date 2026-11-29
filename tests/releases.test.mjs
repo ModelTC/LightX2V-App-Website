@@ -35,6 +35,14 @@ test('Mac selects the uploaded Apple Silicon app ZIP from the explicit Stable ta
   assert.throws(() => resolveMacRelease({ ...stable, prerelease: true }), /stable tag/);
 });
 
+test('Mac prefers the Stable DMG even when the updater ZIP is listed first', () => {
+  const stable = release('mac');
+  const zip = stable.assets[0];
+  const dmg = { ...zip, name: zip.name.replace('.zip', '.dmg'), browser_download_url: zip.browser_download_url.replace('.zip', '.dmg') };
+  stable.assets.push(dmg);
+  assert.equal(resolveMacRelease(stable).url, dmg.browser_download_url);
+});
+
 test('Windows prefers a downloadable stable release over a newer preview', () => {
   const olderStable = release('windows', { tag: 'v0.3.10', published: '2026-11-01T00:00:00Z' });
   const newerPreview = release('windows', { tag: 'v0.4.0-beta', preview: true });
